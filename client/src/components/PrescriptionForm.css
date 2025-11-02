@@ -1,0 +1,37 @@
+.prescription-container {
+  padding: 20px;
+  max-width: 500px;
+  margin: auto;
+}
+
+.prescription-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.prescription-form input,
+.prescription-form textarea {
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 10px;
+}
+
+.prescription-form button {
+  background-color: #28a745;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.prescription-form button:hover {
+  background-color: #1e7e34;
+}
+
+.status-message {
+  margin-bottom: 10px;
+  color: green;
+  font-weight: 500;
+}

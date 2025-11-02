@@ -1,0 +1,132 @@
+.doctor-dashboard {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  color: #333;
+  background-color: #fafafa;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.doctor-dashboard h2 {
+  text-align: center;
+  color: #007bff;
+  margin-bottom: 20px;
+}
+
+/* ===== Section Styling ===== */
+.section {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 25px;
+}
+
+.section h3 {
+  color: #007bff;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #007bff;
+  display: inline-block;
+  padding-bottom: 4px;
+}
+
+/* ===== Tables ===== */
+.appointments-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.appointments-table th,
+.appointments-table td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: left;
+}
+
+.appointments-table th {
+  background-color: #007bff;
+  color: white;
+}
+
+.appointments-table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.appointments-table tr:hover {
+  background-color: #eef5ff;
+}
+
+/* ===== Prescription Form ===== */
+.prescribe-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.prescribe-form label {
+  font-weight: bold;
+}
+
+.prescribe-form input,
+.prescribe-form select,
+.prescribe-form textarea {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 0.95rem;
+}
+
+.prescribe-form textarea {
+  resize: vertical;
+  min-height: 60px;
+}
+
+.prescribe-form button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.2s ease;
+}
+
+.prescribe-form button:hover {
+  background-color: #0056b3;
+}
+
+/* ===== Messages ===== */
+.error {
+  color: red;
+  text-align: center;
+  margin: 10px 0;
+  font-weight: bold;
+}
+
+.success {
+  color: green;
+  text-align: center;
+  margin: 10px 0;
+  font-weight: bold;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .doctor-dashboard {
+    padding: 15px;
+  }
+
+  .appointments-table th,
+  .appointments-table td {
+    font-size: 0.9rem;
+    padding: 6px;
+  }
+
+  .prescribe-form button {
+    padding: 8px;
+  }
+}

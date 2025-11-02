@@ -1,0 +1,262 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+/* ===== GLOBAL STYLES ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.home-container {
+  font-family: "Poppins", sans-serif;
+  color: #1a1a1a;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  overflow-x: hidden;
+  position: relative;
+  background: linear-gradient(135deg, #e6f7ff, #ffffff);
+}
+
+/* ===== WATERMARK BACKGROUND ===== */
+.home-container::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url("https://img.freepik.com/free-photo/doctor-holding-stethoscope-digital-tablet_1232-4972.jpg")
+    no-repeat center center / cover;
+  opacity: 0.08;
+  z-index: 0;
+  filter: blur(1px);
+}
+
+/* ===== HERO SECTION ===== */
+.hero-section {
+  background: linear-gradient(135deg, rgba(0, 119, 182, 0.9), rgba(0, 180, 216, 0.9));
+  color: #ffffff;
+  padding: 120px 20px;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.1);
+  animation: fadeIn 1.2s ease-in-out;
+  position: relative;
+  z-index: 1;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+  font-weight: 700;
+  text-shadow: 1px 2px 4px rgba(0, 0, 0, 0.25);
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  margin-bottom: 25px;
+  opacity: 0.95;
+  max-width: 600px;
+  line-height: 1.6;
+}
+
+/* ===== CTA BUTTON ===== */
+.btn-primary {
+  background: #ffffff;
+  color: #0077b6;
+  padding: 14px 32px;
+  border-radius: 35px;
+  text-decoration: none;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.btn-primary:hover {
+  background: #e0f7ff;
+  transform: scale(1.06);
+  box-shadow: 0 6px 15px rgba(0, 180, 216, 0.3);
+}
+
+/* ===== FEATURES SECTION ===== */
+.features-section {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 30px;
+  flex-wrap: wrap;
+  padding: 80px 20px;
+  background: linear-gradient(180deg, #ffffff, #e6f7ff);
+  animation: slideUp 1.3s ease-in-out;
+  position: relative;
+  z-index: 1;
+}
+
+.feature-card {
+  background: #ffffff;
+  width: 300px;
+  padding: 35px 25px;
+  border-radius: 20px;
+  border: 2px solid #cceeff;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+.feature-card:hover {
+  transform: translateY(-10px) scale(1.03);
+  border-color: #00b4d8;
+  box-shadow: 0 10px 25px rgba(0, 180, 216, 0.3);
+}
+
+.feature-card img {
+  width: 70px;
+  height: 70px;
+  margin-bottom: 20px;
+  filter: drop-shadow(0px 2px 5px rgba(0, 0, 0, 0.2));
+}
+
+.feature-card h3 {
+  color: #0077b6;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.feature-card p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #333;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  background: linear-gradient(135deg, #0077b6, #023e8a);
+  color: #ffffff;
+  text-align: center;
+  padding: 25px 10px;
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.15);
+}
+
+.footer p {
+  margin: 0;
+  opacity: 0.9;
+}
+
+.footer:hover {
+  background: linear-gradient(135deg, #0096c7, #03045e);
+  transition: background 0.5s ease;
+}
+
+
+/* ===== ANIMATIONS ===== */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 992px) {
+  .hero-content h1 {
+    font-size: 2.5rem;
+  }
+  .hero-content p {
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 2rem;
+  }
+
+  .hero-content p {
+    font-size: 0.95rem;
+  }
+
+  .feature-card {
+    width: 85%;
+  }
+
+  .features-section {
+    padding: 60px 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .btn-primary {
+    padding: 12px 24px;
+    font-size: 0.9rem;
+  }
+
+  .hero-section {
+    padding: 80px 15px;
+  }
+}
+
+/* Second CTA Button - Login */
+.btn-secondary {
+  background: transparent;
+  color: #ffffff;
+  border: 2px solid #ffffff;
+  padding: 14px 32px;
+  border-radius: 35px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  margin-left: 15px;
+}
+
+.btn-secondary:hover {
+  background: #ffffff;
+  color: #0077b6;
+  transform: scale(1.05);
+}
+
+/* Button container */
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 25px;
+}
+
+/* Responsive Button Stack */
+@media (max-width: 600px) {
+  .hero-buttons {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .btn-secondary {
+    margin-left: 0;
+  }
+}
+
