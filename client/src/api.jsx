@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "http://localhost:5000/api", // backend base URL
+  baseURL: "https://medicaref.onrender.com", // backend base URL
 });
 
 // Automatically attach JWT token if present
@@ -32,3 +32,4 @@ export const getAppointments = () => API.get("/appointments");
 export const deleteAppointment = (id) => API.delete(`/appointments/${id}`);
 
 export default API;
+
